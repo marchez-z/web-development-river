@@ -1,0 +1,48 @@
+/* Footer base */
+.site-footer {
+  background-color: #000; /* Nero */
+  color: #fff; /* Testo bianco */
+  padding: 40px 20px;
+}
+
+.site-footer a {
+  color: #fff; /* Link bianchi */
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  opacity: 0.7;
+}
+
+/* Layout a 3 colonne */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* Allineamento verticale verso l'alto */
+  gap: 40px;
+}
+
+/* Menu del footer */
+.footer-menu ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex; /* Allineamento orizzontale */
+  gap: 20px; /* Spazio tra gli elementi */
+}
+
+.footer-menu li,
+.footer-social li {
+  margin: 0;
+}
+
+/* Icone social */
+.footer-social i {
+  font-size: 1.6rem;
+  transition: 0.2s;
+}
+
+.footer-social i:hover {
+  transform: scale(1.2);
+}
